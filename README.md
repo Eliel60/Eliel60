@@ -1,8 +1,5 @@
-<h1 align="center">Eliel Mulongo</h1>
-
 <p align="center">
-  <b>Software Developer · Geospatial & Computer Vision · Embedded Systems / IoT</b><br>
-  Lubumbashi, Democratic Republic of the Congo 🇨🇩
+  <img src="assets/banner.svg" alt="Eliel Mulongo · Software Developer · Embedded Systems & IoT" width="100%">
 </p>
 
 <p align="center">
@@ -27,18 +24,24 @@ satellite imagery, interactive maps, full web platforms and connected sensors.
 I trained in **electronics** before moving into software, so I work comfortably on both sides:
 the hardware that measures the world and the platforms that turn measurements into decisions.
 
-My field is **Lubumbashi**. I design for real local constraints: slow connections,
-scarce official data and frequent power cuts.
-
-- 🛰️ I turn satellite imagery into useful answers: where the city grows, since when, and how fast.
-- 🌐 I build complete web platforms: public maps, user accounts, admin moderation and APIs.
-- 🔌 I design embedded and IoT systems: sensors, microcontrollers and data pipelines to the cloud.
+I design for real-world constraints in Africa: slow connections, scarce official data and frequent power cuts.
 
 ---
 
-## 🏗️ Featured project: Lubumbashi Urbanisation
+## 💻 Software Developer
 
-**Mapping the urban growth of Lubumbashi, building by building.**
+<p align="center">
+  <img src="assets/software.svg" alt="Code editor, building age map and growth chart" width="85%">
+</p>
+
+- 🌐 **Web platforms**: Django, REST APIs, PostgreSQL/PostGIS, user accounts, admin moderation.
+- 🛰️ **Geospatial & remote sensing**: turning satellite imagery into answers about where a city grows, since when, and how fast.
+- 🗺️ **Interactive maps**: Leaflet front-ends showing millions of data points clearly.
+- ✅ **Engineering quality**: automated tests, reproducible pipelines, privacy-aware design.
+
+### 🏗️ Featured project: Lubumbashi Urbanisation
+
+**Mapping the urban growth of Lubumbashi (DR Congo), building by building.**
 
 | Part | What it does |
 |---|---|
@@ -49,6 +52,19 @@ scarce official data and frequent power cuts.
 | **Engineering** | 160+ automated tests, YAML configuration, reproducible results, personal data kept private. |
 
 **Stack:** Python · GeoPandas · Rasterio · Google Earth Engine · Django · PostGIS · DRF · Celery · Redis · Leaflet · pytest
+
+---
+
+## 🔌 Embedded Systems & IoT
+
+<p align="center">
+  <img src="assets/iot.svg" alt="Sensors wired to an ESP32 sending data over Wi-Fi to the cloud and a live dashboard" width="85%">
+</p>
+
+- ⚡ **Electronics background**: circuit design, components, soldering and debugging hardware.
+- 🧠 **Microcontrollers**: Arduino and ESP32 programmed in C/C++ with PlatformIO.
+- 📡 **Connectivity**: Wi-Fi, Bluetooth and MQTT to send sensor data reliably.
+- 📊 **End to end**: from the sensor in the field to a live dashboard or map on the web.
 
 ---
 

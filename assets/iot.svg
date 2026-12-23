@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071230"/>
+      <stop offset="1" stop-color="#0d2350"/>
+    </linearGradient>
+    <style>
+      .s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .m{font-family:Consolas,'Courier New',monospace}
+      .led{animation:blink 1.2s steps(1) infinite}
+      @keyframes blink{50%{opacity:.15}}
+      .wave{fill:none;stroke:#5fd0ff;stroke-width:4;stroke-linecap:round;animation:wave 1.8s ease-in-out infinite}
+      .w2{animation-delay:.3s}.w3{animation-delay:.6s}
+      @keyframes wave{0%,100%{opacity:.15}50%{opacity:1}}
+      .flow{stroke-dasharray:6 10;animation:flow 2.5s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-64}}
+    </style>
+  </defs>
+  <rect width="900" height="380" rx="16" fill="url(#bg)"/>
+
+  <!-- sensors -->
+  <g class="s" font-size="13" fill="#9fb3d9">
+    <rect x="40" y="50" width="120" height="70" rx="8" fill="#0a1838" stroke="#22427f"/>
+    <rect x="65" y="64" width="10" height="26" rx="5" fill="none" stroke="#ffcb6b" stroke-width="3"/>
+    <circle cx="70" cy="96" r="8" fill="#ffcb6b"/>
+    <path d="M70 76 V94" stroke="#ffcb6b" stroke-width="4"/>
+    <text x="92" y="82">Temp</text><text x="92" y="100" class="m" fill="#e6edf7">24.6°C</text>
+
+    <rect x="40" y="155" width="120" height="70" rx="8" fill="#0a1838" stroke="#22427f"/>
+    <path d="M70 172 q-12 18 0 30 q12 -12 0 -30z" fill="#4fb8ff"/>
+    <text x="92" y="187">Water</text><text x="92" y="205" class="m" fill="#e6edf7">72 %</text>
+
+    <rect x="40" y="260" width="120" height="70" rx="8" fill="#0a1838" stroke="#22427f"/>
+    <path d="M60 300 l10 -20 l6 12 l6 -6 l8 14" fill="none" stroke="#28c840" stroke-width="3"/>
+    <text x="92" y="292">Power</text><text x="92" y="310" class="m" fill="#e6edf7">ON</text>
+  </g>
+
+  <!-- wires -->
+  <g stroke="#3cb8ff" stroke-width="2" fill="none">
+    <path class="flow" d="M160 85 H220 V160 H270"/>
+    <path class="flow" d="M160 190 H270"/>
+    <path class="flow" d="M160 295 H220 V220 H270"/>
+  </g>
+
+  <!-- ESP32 board -->
+  <rect x="270" y="110" width="200" height="160" rx="10" fill="#10305f" stroke="#5fd0ff" stroke-width="2"/>
+  <g fill="#c9d6ea">
+    <rect x="285" y="100" width="8" height="12"/><rect x="305" y="100" width="8" height="12"/><rect x="325" y="100" width="8" height="12"/><rect x="345" y="100" width="8" height="12"/><rect x="365" y="100" width="8" height="12"/><rect x="385" y="100" width="8" height="12"/><rect x="405" y="100" width="8" height="12"/><rect x="425" y="100" width="8" height="12"/><rect x="445" y="100" width="8" height="12"/>
+    <rect x="285" y="268" width="8" height="12"/><rect x="305" y="268" width="8" height="12"/><rect x="325" y="268" width="8" height="12"/><rect x="345" y="268" width="8" height="12"/><rect x="365" y="268" width="8" height="12"/><rect x="385" y="268" width="8" height="12"/><rect x="405" y="268" width="8" height="12"/><rect x="425" y="268" width="8" height="12"/><rect x="445" y="268" width="8" height="12"/>
+  </g>
+  <rect x="310" y="140" width="100" height="90" rx="4" fill="#1b2d4f" stroke="#7fa3d9"/>
+  <text x="360" y="182" class="s" font-size="18" font-weight="700" fill="#e6edf7" text-anchor="middle">ESP32</text>
+  <text x="360" y="204" class="m" font-size="11" fill="#9fb3d9" text-anchor="middle">Wi-Fi · BLE</text>
+  <path d="M425 140 h30 v10 h-20 v10 h20 v10 h-20 v10 h20" fill="none" stroke="#ffcb6b" stroke-width="2"/>
+  <circle class="led" cx="440" cy="245" r="6" fill="#28c840"/>
+  <circle cx="290" cy="245" r="5" fill="#ff5f57"/>
+
+  <!-- wifi -->
+  <circle cx="530" cy="190" r="6" fill="#5fd0ff"/>
+  <path class="wave" d="M548 172 a26 26 0 0 1 0 36"/>
+  <path class="wave w2" d="M562 160 a44 44 0 0 1 0 60"/>
+  <path class="wave w3" d="M576 148 a62 62 0 0 1 0 84"/>
+
+  <!-- cloud -->
+  <path d="M660 160 a32 32 0 0 1 60 -14 a26 26 0 0 1 46 18 a24 24 0 0 1 -4 48 h-98 a26 26 0 0 1 -4 -52z" fill="#0f2a58" stroke="#5fd0ff" stroke-width="2"/>
+  <text x="712" y="192" class="s" font-size="15" font-weight="700" fill="#e6edf7" text-anchor="middle">MQTT · API</text>
+
+  <!-- dashboard -->
+  <path class="flow" d="M712 212 V262" stroke="#3cb8ff" stroke-width="2" fill="none"/>
+  <rect x="630" y="262" width="164" height="78" rx="8" fill="#0a1838" stroke="#22427f"/>
+  <polyline points="642,322 664,304 686,312 708,290 730,298 752,282 780,292" fill="none" stroke="#5fd0ff" stroke-width="3"/>
+  <text x="642" y="282" class="s" font-size="12" fill="#9fb3d9">Live dashboard</text>
+</svg>

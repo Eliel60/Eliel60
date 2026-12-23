@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b1f"/>
+      <stop offset="1" stop-color="#0b1d45"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#1fa8ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#1fa8ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c3a73" stroke-width="1" opacity="0.5"/>
+    </pattern>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .node{fill:#5fd0ff;animation:pulse 2.4s ease-in-out infinite}
+      .n2{animation-delay:.6s}.n3{animation-delay:1.2s}.n4{animation-delay:1.8s}
+      @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+      .flow{stroke-dasharray:6 10;animation:flow 3s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-64}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+
+  <g stroke="#3cb8ff" stroke-width="2" fill="none" opacity="0.8">
+    <path class="flow" d="M760 70 H860 V150 H940"/>
+    <path class="flow" d="M760 230 H900 V150"/>
+    <path class="flow" d="M1020 150 H1080 V80"/>
+    <path class="flow" d="M1020 150 H1060 V230 H1110"/>
+    <path class="flow" d="M860 150 V40 H1010"/>
+  </g>
+  <rect x="940" y="115" width="80" height="70" rx="8" fill="#0d2a5c" stroke="#5fd0ff" stroke-width="2"/>
+  <g fill="#5fd0ff">
+    <rect x="950" y="105" width="6" height="10"/><rect x="966" y="105" width="6" height="10"/><rect x="982" y="105" width="6" height="10"/><rect x="998" y="105" width="6" height="10"/>
+    <rect x="950" y="185" width="6" height="10"/><rect x="966" y="185" width="6" height="10"/><rect x="982" y="185" width="6" height="10"/><rect x="998" y="185" width="6" height="10"/>
+  </g>
+  <text x="980" y="157" class="t" font-size="16" font-weight="700" fill="#bfe9ff" text-anchor="middle">MCU</text>
+  <circle class="node" cx="760" cy="70" r="7"/>
+  <circle class="node n2" cx="760" cy="230" r="7"/>
+  <circle class="node n3" cx="1080" cy="80" r="7"/>
+  <circle class="node n4" cx="1110" cy="230" r="7"/>
+  <circle class="node n2" cx="1010" cy="40" r="7"/>
+
+  <text x="70" y="120" class="t" font-size="54" font-weight="700" fill="#ffffff">Eliel Mulongo</text>
+  <text x="72" y="168" class="t" font-size="24" fill="#7fd3ff">Software Developer · Embedded Systems &amp; IoT</text>
+  <text x="72" y="208" class="t" font-size="19" fill="#9fb3d9">Geospatial data · Web platforms · Connected sensors</text>
+  <text x="72" y="252" class="t" font-size="16" fill="#6c83b3">Windhoek, Namibia</text>
+</svg>

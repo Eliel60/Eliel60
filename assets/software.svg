@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071230"/>
+      <stop offset="1" stop-color="#0d2350"/>
+    </linearGradient>
+    <style>
+      .m{font-family:Consolas,'Courier New',monospace}
+      .s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .pin{animation:pulse 3s ease-in-out infinite}
+      .p2{animation-delay:1s}.p3{animation-delay:2s}
+      @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+      .bar{animation:grow 3s ease-in-out infinite alternate;transform-origin:bottom;transform-box:fill-box}
+      .b2{animation-delay:.5s}.b3{animation-delay:1s}.b4{animation-delay:1.5s}
+      @keyframes grow{from{transform:scaleY(.55)}to{transform:scaleY(1)}}
+    </style>
+  </defs>
+  <rect width="900" height="380" rx="16" fill="url(#bg)"/>
+
+  <rect x="30" y="30" width="420" height="320" rx="10" fill="#0a1838" stroke="#22427f"/>
+  <rect x="30" y="30" width="420" height="34" rx="10" fill="#132a5a"/>
+  <circle cx="52" cy="47" r="6" fill="#ff5f57"/><circle cx="72" cy="47" r="6" fill="#febc2e"/><circle cx="92" cy="47" r="6" fill="#28c840"/>
+  <text x="240" y="52" class="m" font-size="13" fill="#9fb3d9" text-anchor="middle">views.py</text>
+  <g class="m" font-size="15">
+    <text x="50" y="98"><tspan fill="#c792ea">from</tspan><tspan fill="#e6edf7"> rest_framework </tspan><tspan fill="#c792ea">import</tspan><tspan fill="#e6edf7"> generics</tspan></text>
+    <text x="50" y="132"><tspan fill="#c792ea">class</tspan><tspan fill="#ffcb6b"> BuildingList</tspan><tspan fill="#e6edf7">(generics.ListAPIView):</tspan></text>
+    <text x="74" y="160"><tspan fill="#e6edf7">serializer_class = </tspan><tspan fill="#82aaff">BuildingSerializer</tspan></text>
+    <text x="74" y="188"><tspan fill="#e6edf7">permission_classes = [</tspan><tspan fill="#82aaff">PublicRead</tspan><tspan fill="#e6edf7">]</tspan></text>
+    <text x="50" y="222"><tspan fill="#c792ea">def</tspan><tspan fill="#82aaff"> first_seen</tspan><tspan fill="#e6edf7">(building):</tspan></text>
+    <text x="74" y="250"><tspan fill="#676e95"># fuse radar + optical + height</tspan></text>
+    <text x="74" y="278"><tspan fill="#c792ea">return</tspan><tspan fill="#e6edf7"> detect(building, </tspan><tspan fill="#f78c6c">2016</tspan><tspan fill="#e6edf7">)</tspan></text>
+    <rect class="cur" x="74" y="294" width="9" height="18" fill="#5fd0ff"/>
+  </g>
+
+  <rect x="480" y="30" width="390" height="190" rx="10" fill="#0a1838" stroke="#22427f"/>
+  <g stroke="#1f3f78" stroke-width="2" fill="none">
+    <path d="M490 90 Q560 70 620 110 T780 100 T860 130"/>
+    <path d="M500 170 Q600 140 680 180 T860 160"/>
+    <path d="M600 40 V210 M720 40 V210"/>
+  </g>
+  <rect x="530" y="100" width="26" height="20" fill="#1e5aa8"/>
+  <rect x="566" y="128" width="22" height="18" fill="#2f86d9"/>
+  <rect x="640" y="70" width="30" height="22" fill="#1e5aa8"/>
+  <rect x="690" y="130" width="24" height="20" fill="#5fd0ff"/>
+  <rect x="760" y="80" width="28" height="22" fill="#2f86d9"/>
+  <rect x="800" y="150" width="24" height="18" fill="#5fd0ff"/>
+  <g fill="#ff6b6b">
+    <path class="pin" d="M702 106 a10 10 0 1 1 1 0 l-1 14 z"/>
+    <path class="pin p2" d="M812 126 a10 10 0 1 1 1 0 l-1 14 z"/>
+    <path class="pin p3" d="M578 104 a10 10 0 1 1 1 0 l-1 14 z"/>
+  </g>
+  <text x="496" y="205" class="s" font-size="13" fill="#9fb3d9">Building age map · Leaflet + PostGIS</text>
+
+  <rect x="480" y="236" width="390" height="114" rx="10" fill="#0a1838" stroke="#22427f"/>
+  <text x="496" y="258" class="s" font-size="13" fill="#9fb3d9">New buildings per year</text>
+  <rect class="bar" x="510" y="290" width="40" height="46" fill="#1e5aa8"/>
+  <rect class="bar b2" x="580" y="278" width="40" height="58" fill="#2f86d9"/>
+  <rect class="bar b3" x="650" y="270" width="40" height="66" fill="#3ea0f0"/>
+  <rect class="bar b4" x="720" y="284" width="40" height="52" fill="#4fb8ff"/>
+  <rect class="bar b2" x="790" y="266" width="40" height="70" fill="#5fd0ff"/>
+</svg>
