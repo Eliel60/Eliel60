@@ -1,8 +1,8 @@
 <h1 align="center">Eliel Mulongo</h1>
 
 <p align="center">
-  <b>Développeur logiciel · Géomatique & vision par ordinateur · Systèmes embarqués / IoT</b><br>
-  Lubumbashi, République démocratique du Congo 🇨🇩
+  <b>Software Developer · Geospatial & Computer Vision · Embedded Systems / IoT</b><br>
+  Lubumbashi, Democratic Republic of the Congo 🇨🇩
 </p>
 
 <p align="center">
@@ -12,72 +12,72 @@
   <img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=flat&logo=google&logoColor=white" alt="Google Earth Engine">
   <img src="https://img.shields.io/badge/Leaflet-199900?style=flat&logo=leaflet&logoColor=white" alt="Leaflet">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C/C++">
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white" alt="ESP32">
   <img src="https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white" alt="Arduino">
 </p>
 
 ---
 
-## 👋 À propos
+## 👋 About me
 
-Je construis des outils qui aident à **comprendre et gérer la ville avec des données** :
-images satellites, cartes interactives, plateformes web et capteurs connectés.
+I build tools that help **understand and manage cities with data**:
+satellite imagery, interactive maps, full web platforms and connected sensors.
 
-Mon terrain de travail est **Lubumbashi** : je veux des solutions qui marchent ici,
-avec les vraies contraintes (connexion lente, peu de données officielles, coupures de courant).
+I trained in **electronics** before moving into software, so I work comfortably on both sides:
+the hardware that measures the world and the platforms that turn measurements into decisions.
 
-- 🛰️ Je transforme des images satellites en informations utiles : où la ville grandit, depuis quand, à quel rythme.
-- 🌐 Je crée des plateformes web complètes : carte publique, comptes utilisateurs, espace d'administration, API.
-- 🔌 Je développe des systèmes embarqués et IoT : capteurs, microcontrôleurs, envoi des mesures vers une plateforme.
+My field is **Lubumbashi**. I design for real local constraints: slow connections,
+scarce official data and frequent power cuts.
+
+- 🛰️ I turn satellite imagery into useful answers: where the city grows, since when, and how fast.
+- 🌐 I build complete web platforms: public maps, user accounts, admin moderation and APIs.
+- 🔌 I design embedded and IoT systems: sensors, microcontrollers and data pipelines to the cloud.
 
 ---
 
-## 🏗️ Projet phare : Urbanisation de Lubumbashi
+## 🏗️ Featured project: Lubumbashi Urbanisation
 
-**Cartographie de la croissance urbaine de Lubumbashi, bâtiment par bâtiment.**
+**Mapping the urban growth of Lubumbashi, building by building.**
 
-| Volet | Ce que fait le projet |
+| Part | What it does |
 |---|---|
-| **Analyse satellite** | Chaîne Python qui croise plusieurs capteurs (Sentinel-1 radar, Sentinel-2 optique, hauteurs de bâtiments) pour estimer l'année d'apparition de chaque bâtiment. |
-| **Contrôle qualité** | Règles de vérification, outil d'annotation et contrôle à l'œil sur échantillons pour mesurer la fiabilité des résultats. |
-| **Plateforme web** | Site Django + PostGIS : carte publique de l'âge des bâtiments et de la croissance par commune, comptes (e-mail + téléphone), signalements citoyens avec justificatif, modération par un administrateur. |
-| **API** | API REST géographique (Django REST Framework) avec accès public en lecture et accès protégé pour les institutions. |
-| **Qualité du code** | 160+ tests automatisés, configuration YAML, résultats reproductibles. |
+| **Satellite analysis** | Python pipeline that fuses several sensors (Sentinel-1 radar, Sentinel-2 optical, building heights) to estimate when each building first appeared. |
+| **Quality control** | Validation rules, an annotation tool and visual spot-checks on samples to measure how reliable the results are. |
+| **Web platform** | Django + PostGIS site: public map of building ages and growth per district, accounts (email + phone), citizen reports with supporting documents, and admin moderation. |
+| **API** | Geospatial REST API (Django REST Framework) with public read access and protected access for institutions. |
+| **Engineering** | 160+ automated tests, YAML configuration, reproducible results, personal data kept private. |
 
-**Technologies :** Python · GeoPandas · Rasterio · Google Earth Engine · Django · PostGIS · DRF · Celery · Redis · Leaflet · pytest
+**Stack:** Python · GeoPandas · Rasterio · Google Earth Engine · Django · PostGIS · DRF · Celery · Redis · Leaflet · pytest
 
 ---
 
-## 🧰 Compétences
+## 🧰 Skills
 
-**Langages** — Python · JavaScript · SQL · HTML/CSS · C/C++ (embarqué)
+**Languages** — Python · JavaScript · SQL · HTML/CSS · C/C++
 
 **Web & back-end** — Django · Django REST Framework · PostgreSQL/PostGIS · Celery · Redis · Nginx
 
-**Géomatique & télédétection** — Google Earth Engine · GeoPandas · Rasterio · GDAL · OpenStreetMap · Leaflet
+**Geospatial & remote sensing** — Google Earth Engine · GeoPandas · Rasterio · GDAL · OpenStreetMap · Leaflet
 
-**Embarqué & IoT (en progression)** — Arduino · ESP32 · capteurs · MQTT · PlatformIO
+**Electronics, embedded & IoT** — circuit design · Arduino · ESP32 · sensors · MQTT · PlatformIO
 
-**Méthode** — tests automatisés (pytest) · Git · code documenté · sécurité des données personnelles
-
----
-
-## 🎯 En ce moment
-
-- 🔭 Je finalise la plateforme web d'urbanisation de Lubumbashi.
-- 🌱 J'approfondis les **systèmes embarqués et l'IoT** (ESP32, MQTT) pour relier capteurs et cartes.
-- 🤝 Ouvert aux collaborations : urbanisme, cartographie, villes intelligentes, données pour l'Afrique.
+**Practices** — automated testing (pytest) · Git · clear documentation · data privacy and security
 
 ---
 
-## 📫 Me contacter
+## 🎯 Currently
 
-<!-- Ajoutez ici vos liens publics, par exemple :
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/VOTRE-PROFIL)
--->
+- 🔭 Finishing the Lubumbashi urbanisation web platform.
+- 🔗 Connecting IoT sensors to live maps: measurements in the field, visible on the web.
+- 🤝 Open to collaboration on urban planning, mapping, smart cities and data for Africa.
 
-Écrivez-moi via GitHub, ou ouvrez une *issue* sur l'un de mes projets.
+---
+
+## 📫 Contact
+
+Reach me through GitHub, or open an *issue* on one of my projects.
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Eliel60&theme=tokyonight&hide_border=true" alt="Série de contributions GitHub">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Eliel60&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
 </p>
